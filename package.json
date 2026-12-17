@@ -1,0 +1,33 @@
+{
+  "name": "store-learning-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "老赖不赖 / 美百年门店学习 PWA — 好案例、强人设、拍摄教程、剪辑教程、直播陪跑",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:fast": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "gen:sql": "node scripts/gen-seed-sql.mjs",
+    "gen:icons": "node scripts/gen-icons.mjs",
+    "gen:samples": "node scripts/gen-samples.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

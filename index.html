@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0"
+    />
+    <meta name="theme-color" content="#1c1917" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="老赖不赖 / 美百年门店学习平台：好案例、强人设、拍摄教程、剪辑教程、直播陪跑，门店短视频与直播实战学习一站搞定。"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="门店学习" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>老赖不赖 / 美百年门店学习</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #f7f3ec;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 14px;
+        background: #f7f3ec;
+        color: #1c1917;
+        font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        z-index: 9999;
+      }
+      #boot .b-mark {
+        width: 52px;
+        height: 52px;
+        border-radius: 16px;
+        background: #1c1917;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #boot .b-mark i {
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 9px 0 9px 15px;
+        border-color: transparent transparent transparent #e2542c;
+        margin-left: 4px;
+      }
+      #boot span {
+        font-size: 13px;
+        letter-spacing: 0.2em;
+        color: #8a8378;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="boot" aria-hidden="true">
+      <div class="b-mark"><i></i></div>
+      <span>门店学习 · 加载中</span>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
