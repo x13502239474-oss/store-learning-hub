@@ -8,3 +8,6 @@ dist-ssr
 
 # 本地调试产物
 .shots
+
+# 项目内部记录（不随仓库发布）
+.workbuddy/

@@ -4,6 +4,7 @@
 
 - 线上地址：https://x13502239474-oss.github.io/store-learning-hub/
 - 部署方式：GitHub Pages（静态托管）+ Supabase（数据库 / 存储 / 登录 / Realtime）
+- 当前状态：已接入 Supabase 云端同步（项目 `store-learning`，区域 ap-southeast-1），五版块 + 15 篇示例内容已就绪
 
 ---
 
@@ -78,7 +79,7 @@ npm run typecheck  # 仅类型检查
 
 ## 五、两种运行模式
 
-### 1. 本机演示模式（当前默认，无需任何配置）
+### 1. 本机演示模式（未配置 Supabase 时自动启用）
 
 未配置 Supabase 时自动启用：
 
